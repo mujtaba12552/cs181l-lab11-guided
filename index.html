@@ -1,43 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
+ 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Technology Club</title>
-  <link rel="stylesheet" href="style.css">
+ 
+    <meta charset="UTF-8">
+ 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+    <title>Student Marks Calculator</title>
+ 
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+ 
+    <!-- Connect JavaScript -->
+    <script src="script.js" defer></script>
+ 
 </head>
+ 
 <body>
-  <header>
-    <h1>Student Technology Club</h1>
-    <p>Learn, create and share technology.</p>
-  </header>
-
-  <main>
-    <section>
-      <h2>Welcome</h2>
-      <p>Our club helps students explore web development
-         and useful digital skills through small projects.</p>
-    </section>
-
-    <section>
-      <h2>Club Activities</h2>
-      <ul>
-        <li>Beginner web development sessions</li>
-        <li>Student project demonstrations</li>
-        <li>Technology discussions</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Join the Club</h2>
-      <p id="message">Select the button to display a message.</p>
-      <button id="joinButton">Show Message</button>
-    </section>
-  </main>
-
-  <footer>
-    <p>CS 181L | Student Technology Club</p>
-  </footer>
-  <script src="script.js"></script>
+ 
+    <div class="container">
+ 
+        <h1>Student Marks Calculator</h1>
+ 
+        <p class="description">
+            Enter student information to calculate the result.
+        </p>
+ 
+ 
+        <div class="form-section">
+ 
+            <label for="studentName">Student Name:</label>
+ 
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter student name"
+            >
+ 
+ 
+            <label for="marks">Obtained Marks:</label>
+ 
+            <input
+                type="number"
+                id="marks"
+                placeholder="Enter marks out of 100"
+            >
+ 
+ 
+            <button id="calculateButton" type="button">
+                Calculate Result
+            </button>
+ 
+            <button id="clearButton" type="button">
+                Clear
+            </button>
+ 
+        </div>
+ 
+ 
+        <p id="message">
+            Your result will appear here.
+        </p>
+ 
+ 
+        <div id="resultCard" class="result-card" hidden>
+ 
+            <h2>Student Result</h2>
+ 
+            <p id="displayName"></p>
+ 
+            <p id="displayMarks"></p>
+ 
+            <p id="displayGrade"></p>
+ 
+            <p id="displayStatus"></p>
+ 
+        </div>
+ 
+ 
+        <footer>
+ 
+            <p>CS181L | JavaScript Lab</p>
+ 
+        </footer>
+ 
+    </div>
+ 
 </body>
+ 
 </html>

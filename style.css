@@ -1,45 +1,168 @@
+/* General page design */
+ 
 body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  background: #f2f5f9;
-  color: #222;
+ 
+    font-family: Arial, sans-serif;
+ 
+    background-color: #eef2f7;
+ 
+    margin: 0;
+ 
+    padding: 30px;
+ 
 }
-
-header {
-  background: #17365d;
-  color: white;
-  text-align: center;
-  padding: 35px 15px;
+ 
+ 
+/* Main container */
+ 
+.container {
+ 
+    max-width: 600px;
+ 
+    margin: auto;
+ 
+    background-color: white;
+ 
+    padding: 30px;
+ 
+    border-radius: 10px;
+ 
+    box-shadow: 0 0 10px #cccccc;
+ 
 }
-
-main {
-  max-width: 850px;
-  margin: 25px auto;
-  padding: 0 16px;
+ 
+ 
+/* Main heading */
+ 
+h1 {
+ 
+    text-align: center;
+ 
+    color: #17365d;
+ 
 }
-
-section {
-  background: white;
-  margin-bottom: 18px;
-  padding: 22px;
-  border-radius: 8px;
+ 
+ 
+/* Description */
+ 
+.description {
+ 
+    text-align: center;
+ 
+    color: #555555;
+ 
 }
-
-h2 {
-  color: #2f75a5;
+ 
+ 
+/* Form section */
+ 
+.form-section {
+ 
+    margin-top: 30px;
+ 
 }
-
+ 
+ 
+/* Labels */
+ 
+label {
+ 
+    display: block;
+ 
+    margin-top: 15px;
+ 
+    margin-bottom: 5px;
+ 
+    font-weight: bold;
+ 
+}
+ 
+ 
+/* Input fields */
+ 
+input {
+ 
+    width: 100%;
+ 
+    padding: 12px;
+ 
+    border: 1px solid #cccccc;
+ 
+    border-radius: 5px;
+ 
+    box-sizing: border-box;
+ 
+}
+ 
+ 
+/* Buttons */
+ 
 button {
-  background: #2f75a5;
-  color: white;
-  border: 0;
-  padding: 10px 18px;
-  border-radius: 5px;
-  cursor: pointer;
+ 
+    margin-top: 20px;
+ 
+    padding: 12px 20px;
+ 
+    background-color: #1b75bb;
+ 
+    color: white;
+ 
+    border: none;
+ 
+    border-radius: 5px;
+ 
+    cursor: pointer;
+ 
 }
-
+ 
+ 
+/* Button hover */
+ 
+button:hover {
+ 
+    background-color: #124d80;
+ 
+}
+ 
+ 
+/* Message */
+ 
+#message {
+ 
+    margin-top: 25px;
+ 
+    padding: 12px;
+ 
+    background-color: #eeeeee;
+ 
+    border-radius: 5px;
+ 
+}
+ 
+ 
+/* Result card */
+ 
+.result-card {
+ 
+    margin-top: 20px;
+ 
+    padding: 20px;
+ 
+    background-color: #e8f0fa;
+ 
+    border-radius: 8px;
+ 
+}
+ 
+ 
+/* Footer */
+ 
 footer {
-  text-align: center;
-  padding: 15px;
-  color: #555;
+ 
+    margin-top: 30px;
+ 
+    text-align: center;
+ 
+    color: #777777;
+ 
 }
